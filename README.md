@@ -1,18 +1,31 @@
-# Dhara Gohil
+# Lokesh Shorey
 
-| **Senior Technical Writer** | **AI-Assisted Documentation** | **Knowledge Management** | **Information Architecture** | **Documentation Strategy** |
+| **Lead Technical Writer** | **AI-Assisted Documentation** | **Knowledge Management** | **Information Architecture** | **Documentation Strategy** |
  
-🔗 **LinkedIn**: [https://www.linkedin.com/in/dhara-gohil-5630a254](https://www.linkedin.com/in/dhara-gohil-5630a254)
+🔗 **LinkedIn**: [https://www.linkedin.com/in/lokesh-shorey-122b9911a/](https://www.linkedin.com/in/lokesh-shorey-122b9911a/)
 
 ---
 
 # Professional Summary
 
-Senior Technical Writer and Knowledge Management professional with 14+ years of experience across software development, enterprise support, knowledge management, and technical communications. An experienced software developer who transitioned into technical writing, bringing a strong technical foundation and the ability to bridge the gap between engineering teams and end users.
-
-Possessing 9+ years of expertise in creating and managing customer-facing and internal documentation across telecommunications, enterprise software, e-commerce, industrial automation, and API-driven technologies. Skilled in documentation strategy, content lifecycle management, information architecture, taxonomy development, content governance, and cross-functional stakeholder collaboration.
-
-Demonstrated success leading documentation initiatives for complex enterprise products, improving content quality, usability, consistency, and knowledge discoverability. Experienced in applying AI-assisted documentation practices, generative AI tools, and modern content development methodologies to enhance content creation efficiency, drive knowledge reuse, and support customer education and self-service enablement.
+Technical writer and content operations leader with more than 12 years of experience, including about
+nine years in documentation and more than five years leading writers in Agile and SAFe teams, across
+fintech, telecom, cloud security, and server hardware. A player-coach who writes and edits hands-on while
+owning templates, style and governance standards, and publishing workflows. Creates and maintains
+release notes, user guides, installation manuals, online help, API documentation (Swagger/OpenAPI and
+Postman), and developer-facing documents for enterprise software. Works with product managers,
+developers, QA, support, and design teams, takes part in sprint and release meetings, and updates
+documentation for new features, enhancements, and changes in each release. Delivers projects on plan
+with risks and dependencies reported, including 10+ releases. Has written for fintech, where content must
+meet compliance and regulatory standards, and has direct experience documenting IT security and mobile
+(iOS and Android) workflows. Led AI content readiness: metadata tagging, content chunking, and LLM
+output review for an AI chatbot built on product documentation, consolidating 30+ documents. Applies
+SEO, AEO, and GEO practices and tracks content quality and performance with Google Analytics and
+Power BI. Learns complex products quickly from specifications and test scenarios, works with minimal
+supervision across multiple projects, and meets aggressive deadlines. Rebuilt a Help portal in MadCap
+Flare, ran usability tests on embedded help, keeps documentation under version control, and produces
+technical videos for troubleshooting and setup. Certified AI Technical Writer and recipient of five awards,
+including the FIS Innovate Award (2025). Open to relocation across India.
 
 ---
 
@@ -20,15 +33,11 @@ Demonstrated success leading documentation initiatives for complex enterprise pr
 
 ## 📘 Technical Writing
 
-Documentation project created for an imaginary **OmniLib House** library system demonstrating structured authoring, information design, and user-focused documentation.
-
-[Project Overview](technical-writing/readme.md){:target="_blank"}
-
+- [Project Overview](technical-writing/readme.md){:target="_blank"}
 - [Architecture Specification](technical-writing/architecture-spec.md){:target="_blank"}
 - [API Reference Guide](technical-writing/api-reference.md){:target="_blank"}
 - [Installation Guide](technical-writing/installation-ops-guide.md){:target="_blank"}
 - [User Guide](technical-writing/user-guide.md){:target="_blank"}
-- [Librarian Runbook](technical-writing/librarian-runbook.md){:target="_blank"}
 - [Troubleshooting Guide](technical-writing/troubleshooting-guide.md){:target="_blank"}
 - [Release Notes](technical-writing/release-notes.md){:target="_blank"}
 
@@ -73,23 +82,6 @@ Real-world documentation transformation approaches based on professional experie
 - [Documentation Modernization](case-studies/documentation-modernization.md){:target="_blank"}
 - [Word-to-DITA Migration](case-studies/word-to-dita-migration.md){:target="_blank"}
 - [DITA-to-Markdown Migration](case-studies/dita-to-markdown-migration.md){:target="_blank"}
-
----
-
-## 🏆 Certifications & Professional Development
-
-- [Best Practices in Document Management](./certifications/best-practices-in-document-management.pdf){:target="_blank"}
-- [Cursor FullStack Development with Vibe Coding](certifications/cursor-fullstack-with-vibe-coding.pdf){:target="_blank"}
-- [Editing and Proofreading Made Simple](certifications/editing-and-proofreading-made-simple.pdf){:target="_blank"}
-- [Google AI for Brainstorming and Planning](certifications/google-ai-for-brainstorming-and-planning.pdf){:target="_blank"}
-- [Google AI Fundamentals](certifications/google-ai-fundamentals.pdf){:target="_blank"}
-- [Information Architecture (AI) Fundamentals](certifications/information-architecture-fundamentals.pdf){:target="_blank"}
-- [Introduction to Technical Writing](certifications/intro-to-tech-writing.pdf){:target="_blank"}
-- [Introduction to Cloud Computing](certifications/intro-to-cloud-computing.pdf){:target="_blank"}
-- [Learn API Documentation with JSON and XML](certifications/api-writing-json-xml-linkedin.pdf){:target="_blank"}
-- [Learn API Technical Writing for REST for Writers](certifications/api-writing-rest-udemy.pdf){:target="_blank"}
-- [Learn API Technical Writing for JSON and XML for Writers](certifications/api-writing-json-xml-Udemy.pdf){:target="_blank"}
-- [Microsoft Azure Fundamentals](certifications/Microsoft-azure.pdf){:target="_blank"}
 
 ---
 
@@ -159,4 +151,4 @@ I am currently open to opportunities in:
 - Documentation Strategy
 - AI-Assisted Documentation
 
-🔗 **LinkedIn**: [https://www.linkedin.com/in/dhara-gohil-5630a254](https://www.linkedin.com/in/dhara-gohil-5630a254)
+🔗 **LinkedIn**: [https://www.linkedin.com/in/lokesh-shorey-122b9911a/](https://www.linkedin.com/in/lokesh-shorey-122b9911a/)
