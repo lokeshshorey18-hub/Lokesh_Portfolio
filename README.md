@@ -82,6 +82,15 @@ Real-world documentation transformation approaches based on professional experie
 - [Documentation Modernization](case-studies/documentation-modernization.md){:target="_blank"}
 - [Word-to-DITA Migration](case-studies/word-to-dita-migration.md){:target="_blank"}
 - [DITA-to-Markdown Migration](case-studies/dita-to-markdown-migration.md){:target="_blank"}
+- [DITA-to-Markdown Migration](case-studies/dita-to-markdown-migration.md){:target="_blank"}
+- [Release Notes Restructuring](1.%20Release%20Notes%20Restructuring.docx){:target="_blank"}
+- [Documentation Modernization Approach](2.%20Documentation%20Modernization%20Approach.docx){:target="_blank"}
+- [First Quarter Priorities](3.%20First%20Quarter%20Priorities.docx){:target="_blank"}
+- [Inventory UI Recommendations](4.%20Inventory%20UI%20Recommendations.docx){:target="_blank"}
+- [Cybersecurity – SEO and GEO Optimized](5.%20Cybersecurity-SEO%20and%20GEO%20Optimized.docx){:target="_blank"}
+- [Apex Documentation](Apex_Documentation.pdf){:target="_blank"}
+- [Kratikal Hardening Email Security Technical Guide](Kratikal%20Hardening%20Email%20Security%20Technical%20Guide%20(1).docx.pdf){:target="_blank"}
+- [VERA Project](VERA_project.pdf){:target="_blank"}
 
 ---
 
